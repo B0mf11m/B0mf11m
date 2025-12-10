@@ -15,7 +15,7 @@
 
 * 🔭 Atualmente estou trabalhando em **Logistica e Automação de Processos **.
 * 🌱 Atualmente estou me aprofundando em **Python**.
-* 💡 Estou procurando ajuda ou colaboração em **Dessenvolvimento de Software**.
+* 💡 Estou procurando ajuda ou colaboração em **Desenvolvimento de Software**.
 
 ---
 
